@@ -1,0 +1,12 @@
+{
+  "train": "data/train.csv",
+  "test": "data/test.csv",
+  "sample_submission": "data/sample_submission.csv",
+  "target": "label",
+  "id_column": "id",
+  "task": "auto",
+  "model": "auto",
+  "output": "submissions/submission.csv",
+  "valid_size": 0.2,
+  "random_state": 42
+}
